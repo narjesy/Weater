@@ -1,0 +1,10 @@
+# ☁️ Weather CLI
+
+یک برنامه خط فرمان برای دریافت آب و هوای لحظه‌ای هر شهر با استفاده از API OpenWeatherMap.
+
+## نیازمندی‌ها
+- Python 3
+- کتابخانه requests
+
+`bash
+pip install requests
