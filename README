@@ -1,10 +1,45 @@
-# ☁️ Weather CLI
+# 🌤️ Weather App (Python)
 
-یک برنامه خط فرمان برای دریافت آب و هوای لحظه‌ای هر شهر با استفاده از API OpenWeatherMap.
+A simple Python-based Weather application that fetches real-time weather data for any city using an external API.
 
-## نیازمندی‌ها
+---
+
+## 📌 Problem Statement
+
+People often need quick access to weather information without opening complex apps or websites.  
+This project solves that by providing a lightweight Python application that shows real-time weather data in an easy way.
+
+---
+
+## 🚀 Features
+
+- Get real-time weather information for any city
+- Display temperature, humidity, and weather condition
+- Simple and fast user input system
+- Error handling for invalid city names or API issues
+
+---
+
+## 🛠️ Tech Stack
+
 - Python 3
-- کتابخانه requests
+- Requests library (for API calls)
+- Weather API (such as OpenWeatherMap)
 
+Python was used because it is lightweight, easy to integrate with APIs, and ideal for small automation projects.
+
+---
+
+## ⚙️ How It Works
+
+The application sends a request to a weather API using the city name provided by the user.  
+The API returns weather data in JSON format, which is then parsed and displayed in a readable format in the terminal.
+
+---
+
+## ▶️ How to Run
+
+1. Clone the repository:
 `bash
+git clone https://github.com/narjesy/Weather
 pip install requests
