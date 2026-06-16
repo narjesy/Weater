@@ -1,17 +1,17 @@
-# 🌤️ Weather App (Python)
+#  Weather App (Python)
 
 A simple Python-based Weather application that fetches real-time weather data for any city using an external API.
 
 ---
 
-## 📌 Problem Statement
+## Problem Statement
 
 People often need quick access to weather information without opening complex apps or websites.  
 This project solves that by providing a lightweight Python application that shows real-time weather data in an easy way.
 
 ---
 
-## 🚀 Features
+## Features
 
 - Get real-time weather information for any city
 - Display temperature, humidity, and weather condition
@@ -20,7 +20,7 @@ This project solves that by providing a lightweight Python application that show
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - Python 3
 - Requests library (for API calls)
@@ -30,14 +30,14 @@ Python was used because it is lightweight, easy to integrate with APIs, and idea
 
 ---
 
-## ⚙️ How It Works
+## How It Works
 
 The application sends a request to a weather API using the city name provided by the user.  
 The API returns weather data in JSON format, which is then parsed and displayed in a readable format in the terminal.
 
 ---
 
-## ▶️ How to Run
+## How to Run
 
 1. Clone the repository:
 `bash
